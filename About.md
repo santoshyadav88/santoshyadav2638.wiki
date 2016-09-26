@@ -1,0 +1,1 @@
+I will provide all basic interview questions which will suitable for job seeking guys.
